@@ -22,3 +22,9 @@ PROJECTS = {
                  field("target", "Recovery target (hours)", "number", default=8),
                  field("hourly", "Estimated cost per hour", "number", default=1000), STATUS], "bia"),
 }
+
+# Additional workflow fields
+PROJECTS[54]["fields"].extend([
+    field('dependencies', 'Process dependencies', 'long', (), ''),
+    field('workaround', 'Workaround', 'long', (), ''),
+])
